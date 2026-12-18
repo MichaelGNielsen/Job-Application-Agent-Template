@@ -2,6 +2,20 @@
 
 Dette dokument fungerer som projektets tekniske hukommelse og strategiske roadmap. Det opdateres før hver væsentlig ændring eller commit.
 
+## 🏁 Status 18. December 2026 - Prompt-optimering: Konstruktiv Erfaringstransfer 🎯📝
+
+Synkroniseret forbedring af `templates/ai_instructions.md` fra MGN-udgaven for at sikre en konstruktiv og professionel præsentation, når jobopslag indeholder nye teknologier eller domæner.
+
+### 🛠️ Tekniske Milepæle
+
+- **Erfaringstransfer og Paralleller:** Tilføjet sektion i `templates/ai_instructions.md`, der forbyder negative/defensive gap-formuleringer (*"Jeg har ikke..."*, *"Det ved jeg ikke"*, *"Jeg mangler erfaring med..."*) og i stedet instruerer AI'en til at vinkle det som *kendskab til* området, evne til *hurtigt at sætte sig ind i* det samt paralleller til dokumenteret erfaring i `BRUTTO_CV`.
+- **Kvalitetstjek & Ansøgning:** Opdateret `Parallel-tjek` og ansøgningsinstruktionerne til at håndhæve den konstruktive vinkling.
+
+---
+
+*Sidst opdateret: 18. december 2026*
+
+
 ## 🏁 Status 15. April 2026 - Fix: Robusthed i Job-Radar & AI JSON-ekstraktion (v6.2.2) 🛡️📡🤖
 
 Fokus på at eliminere "Cannot read properties of undefined (reading 'join')" fejl i job-radaren og forbedre håndteringen af AI-modeller (især Ollama/Gemma), der ikke altid overholder JSON-formatet.
